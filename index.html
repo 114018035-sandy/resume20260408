@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>履歷網站</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: #eef1f6;
+}
+
+.resume {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.header {
+    display: flex;
+    padding: 25px;
+    background: #f5f6fa;
+    align-items: center;
+}
+
+.photo {
+    width: 120px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-right: 20px;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #2c3e50;
+}
+
+.header-text p {
+    margin: 5px 0;
+    color: #666;
+}
+
+.about-tag {
+    display: inline-block;
+    background: #5c6f91;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 25px;
+}
+
+.card {
+    background: #f7f8fb;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #5c6f91;
+}
+
+.footer-bar {
+    display: flex;
+    height: 10px;
+}
+
+.footer-bar div:first-child {
+    flex: 1;
+    background: #c8a97e;
+}
+
+.footer-bar div:last-child {
+    flex: 1;
+    background: #5c6f91;
+}
+
+@media (max-width: 700px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="resume">
+
+    <div class="header">
+        <img src="images/photo.jpg" class="photo">
+        
+        <div class="header-text">
+            <h1>謝家穎</h1>
+            <p>大學生 / Student</p>
+            <p id="studentId"></p>
+            <span class="about-tag">ABOUT ME</span>
+            <p>熱愛服務與人際互動，曾參與偏鄉志工與活動規劃，具備責任感與同理心。</p>
+        </div>
+    </div>
+
+    <!DOCTYPE html>
+<html>
+<body>
+
+<audio controls>
+  <source src="mp3/bg.mp3" type="audio/mpeg">
+  <audio src="mp3/bg.mp3" autoplay muted loop></audio>
+Your browser does not support the audio element.
+</audio>
+
+</body>
+</html>
+
+
+    <div class="content">
+
+        <div class="card">
+            <h3>EDUCATION</h3>
+            <p><b>大學就讀中</b><br>相關科系</p>
+        </div>
+
+        <div class="card">
+            <h3>SKILL</h3>
+            <ul>
+                <li>活動企劃</li>
+                <li>英文溝通</li>
+                <li>基礎網頁設計</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>WORK EXPERIENCE</h3>
+            <p><b>畢聯會表演組</b><br>負責活動安排與規劃</p>
+            <p><b>偏鄉志工</b><br>陪伴與帶領孩童活動</p>
+        </div>
+
+        <div class="card">
+            <h3>PERSONAL SKILLS</h3>
+            <ul>
+                <li>溝通能力</li>
+                <li>團隊合作</li>
+                <li>責任感</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>CONTACT</h3>
+            <p>📧 example@email.com</p>
+            <p>📍 新竹市</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bar">
+        <div></div>
+        <div></div>
+    </div>
+
+</div>
+
+<script>
+    const studentId = "AU114018035";
+    document.getElementById("studentId").innerText = "學號：" + studentId;
+</script>
+
+</body>
+</html>
